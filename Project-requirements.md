@@ -3,7 +3,7 @@
 1. Finding pictures
     1. Provinding access to collections
     1. Provinding access to random pictures
-    1. Provinding access to searching for pictures
+    1. Provinding access to searching for pictures and collections
 1. Giving Unsplash a helping hand 
     1. Display photograph infos on each picture
 2. Setting picture as wallpaper
