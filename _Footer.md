@@ -1,1 +1,1 @@
-A project by Armitage
+A project by Armitage | Made with :heart: in beautiful Montreal
