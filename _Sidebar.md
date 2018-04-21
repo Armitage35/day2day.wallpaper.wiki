@@ -1,7 +1,10 @@
 - [Home]()
 - [Project requirements](https://github.com/Armitage35/day2day.wallpaper/wiki/Project-requirements)
-    - [Collection research](https://github.com/Armitage35/day2day.wallpaper/wiki/Collection-research)
-    - [Search research](https://github.com/Armitage35/day2day.wallpaper/wiki/Search-research)
     - [App design](https://github.com/Armitage35/day2day.wallpaper/wiki/App-design)
+    - Research
+        - [Collection research](https://github.com/Armitage35/day2day.wallpaper/wiki/Collection-research)
+        - [Search research](https://github.com/Armitage35/day2day.wallpaper/wiki/Search-research)
+    - Dev requirements
+        - [Application planning](https://github.com/Armitage35/day2day.wallpaper/wiki/Application-planning)
 - Dev information
     - [Default create-react-app doc](https://github.com/Armitage35/day2day.wallpaper/wiki/Default-create-react-app-doc)  
