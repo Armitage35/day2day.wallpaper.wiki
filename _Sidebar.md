@@ -1,10 +1,11 @@
 - [Home]()
 - [Project requirements](https://github.com/Armitage35/day2day.wallpaper/wiki/Project-requirements)
-    - [App design](https://github.com/Armitage35/day2day.wallpaper/wiki/App-design)
-    - Research
-        - [Collection research](https://github.com/Armitage35/day2day.wallpaper/wiki/Collection-research)
-        - [Search research](https://github.com/Armitage35/day2day.wallpaper/wiki/Search-research)
-    - Dev requirements
-        - [Application planning](https://github.com/Armitage35/day2day.wallpaper/wiki/Application-planning)
+	- [App design](https://github.com/Armitage35/day2day.wallpaper/wiki/App-design)
+	- Research
+		- [Collection research](https://github.com/Armitage35/day2day.wallpaper/wiki/Collection-research)
+		- [Search research](https://github.com/Armitage35/day2day.wallpaper/wiki/Search-research)
+	- Dev requirements
+		- [Application planning](https://github.com/Armitage35/day2day.wallpaper/wiki/Application-planning)
 - Dev information
-    - [Default create-react-app doc](https://github.com/Armitage35/day2day.wallpaper/wiki/Default-create-react-app-doc)  
+	- [Default create-react-app doc](https://github.com/Armitage35/day2day.wallpaper/wiki/Default-create-react-app-doc)  
+	- [Unsplash API notes](https://github.com/Armitage35/day2day.wallpaper/wiki/Unsplash-api-notes)
