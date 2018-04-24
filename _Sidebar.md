@@ -9,3 +9,4 @@
 - Dev information
 	- [Default create-react-app doc](https://github.com/Armitage35/day2day.wallpaper/wiki/Default-create-react-app-doc)  
 	- [Unsplash API notes](https://github.com/Armitage35/day2day.wallpaper/wiki/Unsplash-api-notes)
+	- [CSS grid for dummies](https://github.com/Armitage35/day2day.wallpaper/wiki/CSS-grid-for-dummies)
